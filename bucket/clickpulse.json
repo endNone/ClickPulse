@@ -13,7 +13,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/endNone/ClickPulse/releases/download/v0.3.2/ClickPulse-0.3.2-windows-x64.zip",
-            "hash": "80258893c3e259bf3ba2a63294bdd6e21b3617c935bb8e38e0740aab203b909a",
+            "hash": "1b12a9abca64f63b639aef92cf2ea9d53b899a42cc16645bf8b13df398cf7be3",
             "extract_dir": "ClickPulse-0.3.2-windows-x64"
         }
     },

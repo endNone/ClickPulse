@@ -4,8 +4,8 @@ cask "clickpulse" do
   arch arm: "arm64", intel: "x64"
 
   version "0.3.2"
-  sha256 arm:   "800a692ac7b595ae140c9f2fee6e273977d8ffa830ab07e6c774ea0181031724",
-         intel: "ac3325dd3fd186e1168fed3879e9b8ebf9961b6c7c1cbb75c8dc11aa0a60aa8e"
+  sha256 arm:   "dbfdc5070033a289841f08ddc647987776c3936f7efd2edddb42f8710333fbe5",
+         intel: "2203990a601c7933fee11af1f95578b7e8b2a05acdc4ac5ee30845a694ce7907"
 
   url "https://github.com/endNone/ClickPulse/releases/download/v#{version}/ClickPulse-#{version}-macos-#{arch}.dmg"
   name "ClickPulse"
